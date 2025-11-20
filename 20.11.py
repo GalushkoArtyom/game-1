@@ -31,4 +31,4 @@ def remove_words(path):
         print(str(result_list))
         file.seek(0)
         file.write(result_list)
-
+свыявфывф
